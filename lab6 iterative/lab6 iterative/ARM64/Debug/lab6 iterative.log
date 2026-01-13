@@ -1,0 +1,3 @@
+﻿  lab6 iterative.cpp
+C:\Users\Admin\Documents\Росоха Роман лабораторні\lab6 iterative\lab6 iterative\lab6 iterative.cpp(50,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  lab6 iterative.vcxproj -> C:\Users\Admin\Documents\Росоха Роман лабораторні\lab6 iterative\ARM64\Debug\lab6 iterative.exe
